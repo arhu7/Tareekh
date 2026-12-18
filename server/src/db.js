@@ -6,6 +6,7 @@ let memoryServer = null;
 // project runs on a machine without MongoDB installed.
 export async function connectDB() {
   let uri = process.env.MONGO_URI?.trim();
+  if (!uri && process.env.VERCEL) throw new Error("MONGO_URI is not set. Add your MongoDB Atlas connection string in the Vercel project settings.");
   if (!uri) {
     const { MongoMemoryServer } = await import("mongodb-memory-server");
     memoryServer = await MongoMemoryServer.create();

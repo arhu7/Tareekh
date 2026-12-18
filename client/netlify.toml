@@ -1,0 +1,18 @@
+# Netlify: set Base directory to "client" in the site settings.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Forward API calls to the Express API on Vercel.
+# Replace the URL with your own Vercel deployment URL.
+[[redirects]]
+  from = "/api/*"
+  to = "https://tareekh-api.vercel.app/api/:splat"
+  status = 200
+  force = true
+
+# Single-page app: let React Router handle every other path.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
