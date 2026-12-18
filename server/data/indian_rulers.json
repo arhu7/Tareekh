@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "name": "Chandragupta Maurya",
+    "dynasty": "Maurya Empire",
+    "startYear": -322,
+    "endYear": -298,
+    "region": "North India",
+    "contribution": "Founded Maurya Empire"
+  },
+  {
+    "id": 2,
+    "name": "Ashoka",
+    "dynasty": "Maurya Empire",
+    "startYear": -268,
+    "endYear": -232,
+    "region": "Most of India",
+    "contribution": "Spread Buddhism, Kalinga war"
+  },
+  {
+    "id": 3,
+    "name": "Kanishka",
+    "dynasty": "Kushan Empire",
+    "startYear": 127,
+    "endYear": 150,
+    "region": "North-West India",
+    "contribution": "Promoted trade & Buddhism"
+  },
+  {
+    "id": 4,
+    "name": "Harsha",
+    "dynasty": "Pushyabhuti Dynasty",
+    "startYear": 606,
+    "endYear": 647,
+    "region": "North India",
+    "contribution": "Cultural & religious patronage"
+  },
+  {
+    "id": 5,
+    "name": "Rajaraja Chola I",
+    "dynasty": "Chola Dynasty",
+    "startYear": 985,
+    "endYear": 1014,
+    "region": "South India",
+    "contribution": "Naval power, temple architecture"
+  },
+  {
+    "id": 6,
+    "name": "Krishnadevaraya",
+    "dynasty": "Vijayanagara Empire",
+    "startYear": 1509,
+    "endYear": 1529,
+    "region": "South India",
+    "contribution": "Golden age of Telugu literature"
+  },
+  {
+    "id": 7,
+    "name": "Babur",
+    "dynasty": "Mughal Empire",
+    "startYear": 1526,
+    "endYear": 1530,
+    "region": "North India",
+    "contribution": "Founded Mughal Empire"
+  },
+  {
+    "id": 8,
+    "name": "Akbar",
+    "dynasty": "Mughal Empire",
+    "startYear": 1556,
+    "endYear": 1605,
+    "region": "Most of India",
+    "contribution": "Religious tolerance, administration"
+  },
+  {
+    "id": 9,
+    "name": "Shah Jahan",
+    "dynasty": "Mughal Empire",
+    "startYear": 1628,
+    "endYear": 1658,
+    "region": "North India",
+    "contribution": "Built Taj Mahal"
+  },
+  {
+    "id": 10,
+    "name": "Aurangzeb",
+    "dynasty": "Mughal Empire",
+    "startYear": 1658,
+    "endYear": 1707,
+    "region": "Most of India",
+    "contribution": "Largest Mughal expansion"
+  },
+  {
+    "id": 11,
+    "name": "Shivaji Maharaj",
+    "dynasty": "Maratha Empire",
+    "startYear": 1674,
+    "endYear": 1680,
+    "region": "Western India",
+    "contribution": "Founded Maratha Empire"
+  },
+  {
+    "id": 12,
+    "name": "Ranjit Singh",
+    "dynasty": "Sikh Empire",
+    "startYear": 1801,
+    "endYear": 1839,
+    "region": "Punjab Region",
+    "contribution": "Unified Punjab"
+  },
+  {
+    "id": 13,
+    "name": "British Rule",
+    "dynasty": "British Empire",
+    "startYear": 1858,
+    "endYear": 1947,
+    "region": "Entire India",
+    "contribution": "Colonial administration"
+  },
+  {
+    "id": 14,
+    "name": "Independent India",
+    "dynasty": "Republic of India",
+    "startYear": 1947,
+    "endYear": null,
+    "region": "Entire India",
+    "contribution": "Democratic governance"
+  }
+]

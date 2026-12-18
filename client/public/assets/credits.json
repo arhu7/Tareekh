@@ -1,0 +1,354 @@
+{
+  "babur": {
+    "file": "babur.webp",
+    "title": "Humayun and Babur (Late Shah Jahan Album) Babur detail.jpg",
+    "article": "Babur",
+    "artist": "c.1650",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Humayun_and_Babur_(Late_Shah_Jahan_Album)_Babur_detail.jpg"
+  },
+  "humayun": {
+    "file": "humayun.webp",
+    "title": "Contemporary portrait of Humayun seated (made in Kabul in 1550-1555).jpg",
+    "article": "Humayun",
+    "artist": "Circa 1550-55 artist",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Contemporary_portrait_of_Humayun_seated_(made_in_Kabul_in_1550-1555).jpg"
+  },
+  "akbar": {
+    "file": "akbar.webp",
+    "title": "Govardhan. Akbar With Lion and Calf ca. 1630, Metmuseum (cropped).jpg",
+    "article": "Akbar",
+    "artist": "Govardhan / Mir Ali Heravi",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Govardhan._Akbar_With_Lion_and_Calf_ca._1630,_Metmuseum_(cropped).jpg"
+  },
+  "jahangir": {
+    "file": "jahangir.webp",
+    "title": "Jahangircrop.jpeg",
+    "article": "Jahangir",
+    "artist": "Abu al-Hasan",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Jahangircrop.jpeg"
+  },
+  "shahjahan": {
+    "file": "shahjahan.webp",
+    "title": "'Jujhar Singh Bundela Kneels in Submission to Shah Jahan', painted by Bichitr, c. 1630, Chester Beatty Library (cropped2).jpg",
+    "article": "Shah Jahan",
+    "artist": "Bichitr",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:%27Jujhar_Singh_Bundela_Kneels_in_Submission_to_Shah_Jahan%27,_painted_by_Bichitr,_c._1630,_Chester_Beatty_Library_(cropped2).jpg"
+  },
+  "aurangzeb": {
+    "file": "aurangzeb.webp",
+    "title": "Aurangzeb-portrait.jpg",
+    "article": "Aurangzeb",
+    "artist": "Darbarscene.jpg: Cordanrad derivative work: Rani nurmai (talk)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Aurangzeb-portrait.jpg"
+  },
+  "zafar": {
+    "file": "zafar.webp",
+    "title": "Bahadur Shah II of India.jpg",
+    "article": "Bahadur Shah Zafar",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Bahadur_Shah_II_of_India.jpg"
+  },
+  "mumtaz": {
+    "file": "mumtaz.webp",
+    "title": "Portrait of Mumtaz Mahal on Ivory (cropped).jpg",
+    "article": "Mumtaz Mahal",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Mumtaz_Mahal_on_Ivory_(cropped).jpg"
+  },
+  "nurjahan": {
+    "file": "nurjahan.webp",
+    "title": "Nurjahan.jpg",
+    "article": "Nur Jahan",
+    "artist": "Unknown",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Nurjahan.jpg"
+  },
+  "dara": {
+    "file": "dara.webp",
+    "title": "Dara-S.png",
+    "article": "Dara Shikoh",
+    "artist": "Gurkan1526",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dara-S.png"
+  },
+  "shershah": {
+    "file": "shershah.webp",
+    "title": "Painting of Sher Shah Suri (colored) from a manuscript of Tarikh-i-Khandan-i-Timuriya, prepared by the court painters of Mughal emperor Akbar, circa 16th century (Detailed).jpg",
+    "article": "Sher Shah Suri",
+    "artist": "Unknown",
+    "license": "Public domain",
+    "source": "https://en.wikipedia.org/wiki/File:Painting_of_Sher_Shah_Suri_(colored)_from_a_manuscript_of_Tarikh-i-Khandan-i-Timuriya,_prepared_by_the_court_painters_of_Mughal_emperor_Akbar,_circa_16th_century_(Detailed).jpg"
+  },
+  "nadir": {
+    "file": "nadir.webp",
+    "title": "Contemporary portrait of Nader Shah. Artist unknown, created in ca. 1740 in Iran (cropped).jpg",
+    "article": "Nader Shah",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Contemporary_portrait_of_Nader_Shah._Artist_unknown,_created_in_ca._1740_in_Iran_(cropped).jpg"
+  },
+  "hemu": {
+    "file": "hemu.webp",
+    "title": "Maharaja Hemu Bhargava - Victor of Twenty Two Pitched Battles, 1910s.jpg",
+    "article": "Hemu",
+    "artist": "Unknown (Bazaar art)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Maharaja_Hemu_Bhargava_-_Victor_of_Twenty_Two_Pitched_Battles,_1910s.jpg"
+  },
+  "pratap": {
+    "file": "pratap.webp",
+    "title": "Maharana Pratap By Surendra Singh Shaktawat.jpg",
+    "article": "Maharana Pratap",
+    "artist": "Surendra Singh Shaktawat (Semliyaheera)",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Maharana_Pratap_By_Surendra_Singh_Shaktawat.jpg"
+  },
+  "shivaji": {
+    "file": "shivaji.webp",
+    "title": "Shivaji British Museum.jpg",
+    "article": "Shivaji",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Shivaji_British_Museum.jpg"
+  },
+  "panipat1526": {
+    "file": "panipat1526.webp",
+    "title": "The battle of Panipat and the death of Sultan Ibrāhīm, the last of the Lōdī Sultans of Delhi.jpg",
+    "article": "First Battle of Panipat",
+    "artist": "Ẓahīr ud-Dīn Muḥammad Bābur (1483-1530) It contains 30 mostly full-page miniatures in fine Mughal style by at least two different artists.",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:The_battle_of_Panipat_and_the_death_of_Sultan_Ibr%C4%81h%C4%ABm,_the_last_of_the_L%C5%8Dd%C4%AB_Sultans_of_Delhi.jpg"
+  },
+  "khanwa": {
+    "file": "khanwa.webp",
+    "title": "Babur’s army in battle against the army of Rana Sanga at.jpg",
+    "article": "Battle of Khanwa",
+    "artist": "\"Mirza 'Abd al-Rahim, Khan-i khanan (Mirza 'Abd al-Rahim, Khan-i khanan)\"",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Babur%E2%80%99s_army_in_battle_against_the_army_of_Rana_Sanga_at.jpg"
+  },
+  "humayuntomb": {
+    "file": "humayuntomb.webp",
+    "title": "Tomb of Humayun, Delhi.jpg",
+    "article": "Humayun's tomb",
+    "artist": "Muhammad Mahdi Karim",
+    "license": "GFDL 1.2",
+    "source": "https://commons.wikimedia.org/wiki/File:Tomb_of_Humayun,_Delhi.jpg"
+  },
+  "panipat1556": {
+    "file": "panipat1556.webp",
+    "title": "The defeat of Hemu, Akbarnama.jpg",
+    "article": "Second Battle of Panipat",
+    "artist": "Kankar",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:The_defeat_of_Hemu,_Akbarnama.jpg"
+  },
+  "malwa": {
+    "file": "malwa.webp",
+    "title": "Báz Bahádur and Rúpmatí on horses with attendants.jpg",
+    "article": "Baz Bahadur",
+    "artist": "Unknown artistUnknown artist",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:B%C3%A1z_Bah%C3%A1dur_and_R%C3%BApmat%C3%AD_on_horses_with_attendants.jpg"
+  },
+  "fatehpur": {
+    "file": "fatehpur.webp",
+    "title": "Fatehput Sikiri Buland Darwaza gate 2010.jpg",
+    "article": "Fatehpur Sikri",
+    "artist": "Marcin Białek",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fatehput_Sikiri_Buland_Darwaza_gate_2010.jpg"
+  },
+  "haldighati": {
+    "file": "haldighati.webp",
+    "title": "Chokha, Battle of Haldighati, painted 1822.jpg",
+    "article": "Battle of Haldighati",
+    "artist": "Chokha",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Chokha,_Battle_of_Haldighati,_painted_1822.jpg"
+  },
+  "dinilahi": {
+    "file": "dinilahi.webp",
+    "title": "Emperor Akbar.png",
+    "article": "Din-i Ilahi",
+    "artist": "Unknown artistUnknown artist",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Emperor_Akbar.png"
+  },
+  "lahorefort": {
+    "file": "lahorefort.webp",
+    "title": "Lahore Fort view from Baradari.jpg",
+    "article": "Lahore Fort",
+    "artist": "Rohaan Bhatti",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lahore_Fort_view_from_Baradari.jpg"
+  },
+  "jahangirsufi": {
+    "file": "jahangirsufi.webp",
+    "title": "Bichitr - Jahangir Preferring a Sufi Shaikh to Kings, from the St. Petersburg album - Google Art Project.jpg",
+    "article": "Jahangir Preferring a Sufi Shaikh to Kings",
+    "artist": "Bichitr",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Bichitr_-_Jahangir_Preferring_a_Sufi_Shaikh_to_Kings,_from_the_St._Petersburg_album_-_Google_Art_Project.jpg"
+  },
+  "tajmahal": {
+    "file": "tajmahal.webp",
+    "title": "Taj Mahal (Edited).jpeg",
+    "article": "Taj Mahal",
+    "artist": "Yann; edited by Jim Carter",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg"
+  },
+  "shalimar": {
+    "file": "shalimar.webp",
+    "title": "Reflection of Farah Baksh Terrace (Upper Terrace) main building.jpg",
+    "article": "Shalamar Gardens, Lahore",
+    "artist": "Muhammad Ashar",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Reflection_of_Farah_Baksh_Terrace_(Upper_Terrace)_main_building.jpg"
+  },
+  "redfort": {
+    "file": "redfort.webp",
+    "title": "Delhi fort.jpg",
+    "article": "Red Fort",
+    "artist": "PerSona77",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Delhi_fort.jpg"
+  },
+  "samugarh": {
+    "file": "samugarh.webp",
+    "title": "The Battle of Samugarh.jpg",
+    "article": "Battle of Samugarh",
+    "artist": "Payag",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Battle_of_Samugarh.jpg"
+  },
+  "badshahi": {
+    "file": "badshahi.webp",
+    "title": "Badshahi Mosque front picture.jpg",
+    "article": "Badshahi Mosque",
+    "artist": "Romero Maia",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Badshahi_Mosque_front_picture.jpg"
+  },
+  "sisganj": {
+    "file": "sisganj.webp",
+    "title": "Sisganj GUrudwara in Old Delhi.jpg4.jpg",
+    "article": "Gurdwara Sis Ganj Sahib",
+    "artist": "Pinakpani",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sisganj_GUrudwara_in_Old_Delhi.jpg4.jpg"
+  },
+  "golconda": {
+    "file": "golconda.webp",
+    "title": "Emperor Aurangzebe at the siege of Golconda, 1687.jpeg",
+    "article": "Siege of Golconda",
+    "artist": "Anne S.K. Brown Military Collection",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Emperor_Aurangzebe_at_the_siege_of_Golconda,_1687.jpeg"
+  },
+  "nadirdelhi": {
+    "file": "nadirdelhi.webp",
+    "title": "Nadir Shah at the sack of Delhi - Battle scene with Nader Shah on horseback, possibly by Muhammad Ali ibn Abd al-Bayg ibn Ali Quli Jabbadar, mid-18th century, Museum of Fine Arts, Boston.jpg",
+    "article": "Nader Shah's invasion of India",
+    "artist": "possibly by Muhammad Ali ibn Abd al-Bayg ibn Ali Quli Jabbadar",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Nadir_Shah_at_the_sack_of_Delhi_-_Battle_scene_with_Nader_Shah_on_horseback,_possibly_by_Muhammad_Ali_ibn_Abd_al-Bayg_ibn_Ali_Quli_Jabbadar,_mid-18th_century,_Museum_of_Fine_Arts,_Boston.jpg"
+  },
+  "peacock": {
+    "file": "peacock.webp",
+    "title": "The Mughal Emperor and His Court, c. 1774 - V&A.jpg",
+    "article": "Peacock Throne",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Mughal_Emperor_and_His_Court,_c._1774_-_V%26A.jpg"
+  },
+  "plassey": {
+    "file": "plassey.webp",
+    "title": "Lord Clive meeting with Mir Jafar after the Battle of Plassey.jpg",
+    "article": "Battle of Plassey",
+    "artist": "Francis Hayman",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Lord_Clive_meeting_with_Mir_Jafar_after_the_Battle_of_Plassey.jpg"
+  },
+  "rebellion1857": {
+    "file": "rebellion1857.webp",
+    "title": "Indian Rebellion of 1857.jpg",
+    "article": "Indian Rebellion of 1857",
+    "artist": "Unknown authorUnknown author Cambridge University Press; Stanford's Geogl. Estabt..",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Indian_Rebellion_of_1857.jpg"
+  },
+  "wazirkhan": {
+    "file": "wazirkhan.webp",
+    "title": "Wazir Khan Mosque by Moiz.jpg",
+    "article": "Wazir Khan Mosque",
+    "artist": "Moiz Ismaili",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wazir_Khan_Mosque_by_Moiz.jpg"
+  },
+  "akbarnama": {
+    "file": "akbarnama.webp",
+    "title": "Binding from \"Akbarnama\" (CBL In 03).jpg",
+    "article": "Akbarnama",
+    "artist": "Unknown",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Binding_from_%22Akbarnama%22_(CBL_In_03).jpg"
+  },
+  "baburnama": {
+    "file": "baburnama.webp",
+    "title": "An awards ceremony in the Sultan Ibrāhīm’s court before being sent on an expedition to Sambhal.jpg",
+    "article": "Baburnama",
+    "artist": "Ẓahīr ud-Dīn Muḥammad Bābur (1483-1530) It contains 30 mostly full-page miniatures in fine Mughal style by at least two different artists.",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:An_awards_ceremony_in_the_Sultan_Ibr%C4%81h%C4%ABm%E2%80%99s_court_before_being_sent_on_an_expedition_to_Sambhal.jpg"
+  },
+  "padshahnama": {
+    "file": "padshahnama.webp",
+    "title": "Padshahnama Manuscript.jpg",
+    "article": "Padshahnama",
+    "artist": "Royal Collection Trust",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Padshahnama_Manuscript.jpg"
+  },
+  "hamzanama": {
+    "file": "hamzanama.webp",
+    "title": "The Spy Zanbur Bringing Mahiyya to the City of Tawariq, Folio from a Hamzanama ca. 1570 (74x57.2 cm) Metmuseum N-Y.jpg",
+    "article": "Hamzanama",
+    "artist": "Kesu Das",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Spy_Zanbur_Bringing_Mahiyya_to_the_City_of_Tawariq,_Folio_from_a_Hamzanama_ca._1570_(74x57.2_cm)_Metmuseum_N-Y.jpg"
+  },
+  "mughalpainting": {
+    "file": "mughalpainting.webp",
+    "title": "Govardhan. Jahangir Visiting the Ascetic Jadrup. ca. 1616-20, Musee Guimet, Paris.jpg",
+    "article": "Mughal painting",
+    "artist": "Govardhan (attribution)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Govardhan._Jahangir_Visiting_the_Ascetic_Jadrup._ca._1616-20,_Musee_Guimet,_Paris.jpg"
+  },
+  "jamamasjid": {
+    "file": "jamamasjid.webp",
+    "title": "Jama Masjid - In the Noon.jpg",
+    "article": "Jama Masjid, Delhi",
+    "artist": "Bikashrd",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jama_Masjid_-_In_the_Noon.jpg"
+  },
+  "agrafort": {
+    "file": "agrafort.webp",
+    "title": "Agra Fort 2.jpg",
+    "article": "Agra Fort",
+    "artist": "Argha1812",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Agra_Fort_2.jpg"
+  }
+}
